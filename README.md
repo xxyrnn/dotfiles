@@ -21,7 +21,7 @@ The repo also contains configurations for `bash` and `zsh` as shells and `neovim
       btop pfetch networkmanager iwd nm-applet blueman awww hyprpm udiskie yazi fastfetch btop wleave bat lsd ripgrep plocate
   ```
   
-3. Download [`fast-syntax-highlighting`](https://github.com/zdharma-continuum/fast-syntax-highlighting) **(ONLY IF YOU USE `zsh`)**:
+3. Download [`fast-syntax-highlighting`](https://github.com/zdharma-continuum/fast-syntax-highlighting) **(ONLY NEEDED IF YOU USE `zsh`)**:
 
   ```bash
   git clone https://github.com/zdharma-continuum/fast-syntax-highlighting.git /usr/share/zsh/plugins/
