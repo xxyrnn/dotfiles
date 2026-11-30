@@ -4,7 +4,7 @@
 
 local colors = require("modules.colors")
 
---[[ hl.config({
+hl.config({
 	plugin = {
 		borders_plus_plus = {
 			enabled = false,
@@ -12,10 +12,10 @@ local colors = require("modules.colors")
 			natural_rounding = true,
 
 			col = {
-				border_1 = colors.accent,
+				border_1 = colors.accent
 			},
 
-			border_size_1 = 2,
-		},
-	},
-}) --]]
+			border_size_1 = 2
+		}
+	}
+})

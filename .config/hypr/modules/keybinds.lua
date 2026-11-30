@@ -5,7 +5,7 @@
 --[[ COMMON APPS --]]
 
 local terminal = "kitty" -- other common options: `kitty`, `alacritty`
-local file_manager = "nemo" -- other common options: `thunar`, `dolphin`
+local file_manager = "nautilus" -- other common options: `thunar`, `dolphin`
 local menu = "rofi" -- other common options: `wofi`, `dmenu`
 local browser = "firefox" -- other common options: `brave`, `chromium`
 

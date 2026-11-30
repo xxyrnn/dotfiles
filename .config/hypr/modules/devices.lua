@@ -2,6 +2,8 @@
 --- devices.lua ---
 -------------------
 
+--[[ KEYBOARD --]]
+
 hl.config({
     input = {
         kb_layout = "us,it",
@@ -11,7 +13,7 @@ hl.config({
         kb_rules = "",
         follow_mouse = 1,
 
-        sensitivity = 0, --- -1.0 - 1.0, 0 means no modification
+        sensitivity = 0, -- -1.0 - 1.0, 0 means no modification
 
         touchpad = {
             natural_scroll = true
@@ -19,13 +21,18 @@ hl.config({
     }
 })
 
--- See https://wiki.hypr.land/Configuring/Gestures
+--[[ TOUCHPAD --]]
+
+-- change workspace by swiping with 3 fingers
 hl.gesture({
     fingers = 3,
     direction = "horizontal",
     action = "workspace"
 })
 
+--[[ MOUSE --]]
+
+-- EXAMPLE
 -- hl.device({
 --     name = "epic-mouse-v1",
 --     sensitivity = -0.5

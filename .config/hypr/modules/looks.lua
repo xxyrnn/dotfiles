@@ -1,1 +1,1 @@
-/home/xyrn/.config/themes/catppuccin/configs/hypr/looks.lua
+/home/xyrn/.config/themes/vaporwave/configs/hypr/looks.lua

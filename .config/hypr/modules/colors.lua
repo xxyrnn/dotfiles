@@ -1,1 +1,1 @@
-/home/xyrn/.config/themes/catppuccin/colorschemes/hypr/colors.lua
+/home/xyrn/.config/themes/vaporwave/colorschemes/hypr/colors.lua

@@ -11,5 +11,8 @@ require("modules.animations")
 require("modules.rules")
 require("modules.layouts")
 require("modules.devices")
-require("modules.keybindings")
+require("modules.keybinds")
 require("modules.plugins")
+
+-- HyprMod managed settings
+require("hyprland-gui")
