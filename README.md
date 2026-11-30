@@ -9,35 +9,34 @@ Furthermore, this guide uses `fish` as shell and `helix` and `micro` as terminal
 The repo also contains configurations for `bash` and `zsh` as shells and `neovim` as terminal editor.
 
 1. Install dependencies:
-   
-  ```bash
-  sudo pacman -Sy base-devel python3 npm
-  ```
+
+   ```bash
+   sudo pacman -Sy base-devel python3 npm
+   ```
   
 2. Install software:
-   
-  ```bash
-  sudo pacman -Sy polkit polkit-gnome ly hyprland quickshell kitty pipewire fish helix rofi zed nwg-look qt5ct qt6ct wiremix \
+   ```bash
+   sudo pacman -Sy polkit polkit-gnome ly hyprland quickshell kitty pipewire fish helix rofi zed nwg-look qt5ct qt6ct wiremix \
       btop pfetch networkmanager iwd nm-applet blueman awww hyprpm udiskie yazi fastfetch btop wleave bat lsd ripgrep plocate
-  ```
+   ```
   
-3. Download [`fast-syntax-highlighting`](https://github.com/zdharma-continuum/fast-syntax-highlighting) **(ONLY IF YOU USE `zsh`)**:
+3. Download [`fast-syntax-highlighting`](https://github.com/zdharma-continuum/fast-syntax-highlighting) **(ONLY NEEDED IF YOU USE `zsh`)**:
 
-  ```bash
-  git clone https://github.com/zdharma-continuum/fast-syntax-highlighting.git /usr/share/zsh/plugins/
-  ```
+   ```bash
+   git clone https://github.com/zdharma-continuum/fast-syntax-highlighting.git /usr/share/zsh/plugins/
+   ```
 
 4. Clone the repo and `cd` into it:
 
-  ```bash
-  git clone https://github.com/xxyrnn/dotfiles.git && cd dotfiles
-  ```
+   ```bash
+   git clone https://github.com/xxyrnn/dotfiles.git && cd dotfiles
+   ```
 
 5. Make `install.sh` executable and run it:
 
-  ```bash
-  chmod +x install.sh && ./install.sh
-  ```
+   ```bash
+   chmod +x install.sh && ./install.sh
+   ```
 
 ---
 
@@ -45,21 +44,20 @@ The repo also contains configurations for `bash` and `zsh` as shells and `neovim
 
 ### Shell
 
-You should consider editing the following line in `~/.config/fish/conf.d/environment.fish` (for `fish`) with your preferred
-locale, if necessary:
-
-```bash
-set -gx LC_ALL "en_US.UTF-8"
-```
-
-or in `~/.zshenv` (for `zsh`):
+If needed, edit the following line in `~/.bashrc` (for `bash`) or `~/.zshrc` (for `zsh`) with your preferred locale:
 
 ```bash
 export LC_ALL="en_US.UTF-8"
 ```
 
+or in `~/.config/fish/conf.d/environment.fish` if you use `fish`:
+
+```fish
+set -gx LC_ALL "en_US.UTF-8"
+```
+
 > [!NOTE]
-> If you do not know what locale you are using, run `cat /etc/locale.conf` and read the value of the `LANG` variable.
+> If you don't know what locale you're using, run `cat /etc/locale.conf` and use the value of the `LANG` variable.
 
 ### GTK
 
