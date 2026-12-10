@@ -1,0 +1,10 @@
+module Quickshell
+
+singleton Colors 1.0 Colors.qml
+singleton Icons 1.0 Icons.qml
+singleton Style 1.0 Style.qml
+
+Pill 1.0 Pill.qml
+ThemedText 1.0 ThemedText.qml
+WifiMenu 1.0 WifiMenu.qml
+BluetoothMenu 1.0 BluetoothMenu.qml

@@ -1,0 +1,1 @@
+../misc/Pill.qml
