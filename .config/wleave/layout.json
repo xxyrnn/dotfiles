@@ -1,0 +1,37 @@
+{
+    "button-defaults": {
+        "keybind-label": "%S"
+    },
+    "buttons": [
+        {
+            "label": "lock",
+            "action": "hyprlock",
+            "text": "",
+            "keybind": "",
+            "icon": "/usr/share/wleave/icons/lock.svg"
+        },
+        {
+            "label": "logout",
+            "action": "hyprshutdown",
+            "text": "",
+            "keybind": "",
+            "icon": "/usr/share/wleave/icons/logout.svg"
+        },
+        {
+            "label": "shutdown",
+            "action": "poweroff",
+            "text": "",
+            "keybind": "",
+            "icon": "/usr/share/wleave/icons/shutdown.svg"
+        },
+        {
+            "label": "reboot",
+            "action": "reboot",
+            "text": "",
+            "keybind": "",
+            "icon": "/usr/share/wleave/icons/reboot.svg"
+        }
+    ],
+    "button-aspect-ratio": "3/2",
+    "no-version-info": true
+}

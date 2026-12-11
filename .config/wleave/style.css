@@ -1,0 +1,60 @@
+/************************/
+/*** wleave/style.css ***/
+/************************/
+
+window {
+    background-color: rgba(12, 12, 12, 0.8);
+}
+
+button {
+    color: oklab(from var(--view-fg-color) var(--standalone-color-oklab));
+    background-color: var(--view-bg-color);
+    border: none;
+    padding: 10px;
+}
+
+/* button label.action-name { */
+/*     font-size: 24px; */
+/*     font-weight: 400; */
+/* } */
+
+/* button label.keybind { */
+/*     padding: 2px 8px; */
+/*     border-radius: 4px; */
+/*     font-size: 20px; */
+/*     font-family: monospace; */
+/*     background-color: var(--view-fg-color); */
+/*     color: var(--view-bg-color); */
+/* } */
+
+button:hover label.keybind,
+button:focus label.keybind {
+    opacity: 1;
+}
+
+button:focus,
+button:hover {
+    color: var(--view-bg-color);
+    background-color: color-mix(in srgb, var(--accent-bg-color), var(--view-bg-color));
+}
+
+button:active {
+    color: var(--accent-fg-color);
+    background-color: var(--accent-bg-color);
+}
+
+/* button#lock { */
+/*     --view-fg-color: #ffe8b6; */
+/* } */
+/**/
+/* button#logout { */
+/*     --view-fg-color: #ffcca8; */
+/* } */
+/**/
+/* button#shutdown { */
+/*     --view-fg-color: #ff8d8d; */
+/* } */
+/**/
+/* button#reboot { */
+/*     --view-fg-color: #84ffaa; */
+/* } */
