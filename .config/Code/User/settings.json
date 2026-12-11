@@ -1,25 +1,50 @@
 {
-    "window.controlsStyle": "hidden",
+    "window.commandCenter": false,
+
+    "update.showReleaseNotes": false,
+
+    "chat.titleBar.openInAgentsWindow.enabled": false,
 
     "workbench.startupEditor": "none",
     "workbench.productIconTheme": "fluent-icons",
-    "workbench.iconTheme": "mihale",
-    "workbench.colorTheme": "Synthwave x Fluoromachine",
-    "workbench.secondarySideBar.defaultVisibility": "hidden",
-    "workbench.tree.indent": 15,
-    "workbench.editor.highlightModifiedTabs": true,
+    "workbench.iconTheme": "Mihale",
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "{git,gitlens,chat-editing-snapshot-text-model,copilot,git-graph,git-graph-3}:/**/*.qrc": "default",
+        "*.qrc": "qt-core.qrcEditor"
+    },
+    "workbench.navigationControl.enabled": false,
+    "workbench.browser.showInTitleBar": true,
     "workbench.editor.closeOnFileDelete": true,
+    "workbench.editor.highlightModifiedTabs": true,
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.tree.indent": 15,
 
     "editor.fontFamily": "'JetBrainsMono Nerd Font', monospace",
-    "editor.fontSize": 15,
+    "editor.fontSize": 16,
     "editor.fontLigatures": true,
+    "editor.codeLens": true,
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.minimap.enabled": false,
+    "editor.stickyScroll.enabled": false,
     "editor.guides.bracketPairs": true,
 
     "files.autoSave": "onFocusChange",
     "files.insertFinalNewline": true,
 
+    "terminal.integrated.initialHint": false,
+    
+    "qt-core.additionalQtPaths": [
+        {
+            "name": "Qt-5.15.19-linux-g++-x86_64_from_PATH",
+            "path": "/usr/sbin/qmake"
+        }
+    ],
+    "qt-core.showWelcomePageOnActivation": false,
+
     "css.validate": false,
     "less.validate": false,
     "scss.validate": false,
+    "workbench.colorTheme": "xyrn's theme",
     "python.analysis.typeCheckingMode": "basic"
 }
