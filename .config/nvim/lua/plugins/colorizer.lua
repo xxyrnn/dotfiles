@@ -1,6 +1,6 @@
 return {
     "catgoose/nvim-colorizer.lua",
-    event = "VeryLazy",
+    event = "BufReadPre",
     opts = {
         lazy_load = true,
         user_default_options = {
@@ -8,11 +8,11 @@ return {
             css = true,
             sass = {
                 enable = true,
-                parsers = { "css" },
+                parsers = { "css" }
             },
             xterm = true,
             mode = "virtualtext",
-            virtualtext_inline = "before",
-        },
-    },
+            virtualtext_inline = "before"
+        }
+    }
 }

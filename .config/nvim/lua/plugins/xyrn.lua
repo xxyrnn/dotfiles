@@ -1,0 +1,1 @@
+/home/xyrn/.config/themes/samurai/configs/nvim/xyrn.lua
