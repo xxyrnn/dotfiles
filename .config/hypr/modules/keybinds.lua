@@ -5,8 +5,8 @@
 --[[ COMMON APPS --]]
 
 local terminal = "kitty" -- other common options: `kitty`, `alacritty`
-local file_manager = "nautilus" -- other common options: `thunar`, `dolphin`
-local menu = "rofi" -- other common options: `wofi`, `dmenu`
+local file_manager = "luciole" -- other common options: `nautilus`, `thunar`, `dolphin`
+local menu = "rofi" -- other common options: `wofi`, `tofi`
 local browser = "firefox" -- other common options: `brave`, `chromium`
 
 --[[ MAIN --]]
@@ -16,9 +16,9 @@ local main_mod = "SUPER" -- "Windows" key
 hl.bind(main_mod .. " + RETURN", hl.dsp.exec_cmd(terminal)) -- launch terminal
 hl.bind(main_mod .. " + B", hl.dsp.exec_cmd(browser)) -- launch web browser
 hl.bind(main_mod .. " + Q", hl.dsp.window.close()) -- close active window
-hl.bind(main_mod .. " + SHIFT + Q", hl.dsp.exec_cmd("wlogout")) -- power menu
+hl.bind(main_mod .. " + SHIFT + Q", hl.dsp.exec_cmd("wleave")) -- power menu
 hl.bind(main_mod .. " + L", hl.dsp.exec_cmd("hyprlock")) -- lock screen
-hl.bind("CTRL + ALT + Delete", hl.dsp.exec_cmd("hyprshutdown")) -- exit hyprland
+hl.bind(main_mod .. " + Escape", hl.dsp.exec_cmd("hyprshutdown")) -- exit hyprland
 hl.bind(main_mod .. " + I", hl.dsp.exec_cmd("hyprmod")) -- launch hyprmod for settings
 hl.bind(main_mod .. " + E", hl.dsp.exec_cmd(file_manager)) -- launch file explorer
 hl.bind(main_mod .. " + V", hl.dsp.window.float({ action = "toggle" }))
@@ -26,13 +26,10 @@ hl.bind(main_mod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(main_mod .. " + D", hl.dsp.exec_cmd(menu .. " -show drun")) -- open app menu
 hl.bind(main_mod .. " + N", hl.dsp.exec_cmd("networkmanager_dmenu")) -- show a wifi connection menu using rofi
 hl.bind(main_mod .. " + SHIFT + N", hl.dsp.exec_cmd("rofi-bluetooth")) -- show a bluetooth connection menu using rofi
--- hl.bind(main_mod .. " + SHIFT + W", hl.dsp.exec_cmd("~/.config/waybar/scripts/tglbar.sh")) -- toggle waybar
 hl.bind(main_mod .. " + SHIFT + W", hl.dsp.exec_cmd("~/.config/quickshell/scripts/tglqs.sh")) -- toggle quickshell
 hl.bind(main_mod .. " + F", hl.dsp.window.fullscreen({ mode = 0 })) -- fullscreen current app
 hl.bind(main_mod .. " + T", hl.dsp.exec_cmd("~/.config/themes/rofi-launcher.sh")) -- theme selector
-hl.bind(main_mod .. " + SHIFT + T", hl.dsp.exec_cmd("~/.config/themes/wallpaper-selector.sh")) -- wallpaper selector
-hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m region -o ~/Pictures/Screenshots -z")) -- take screenshot
-hl.bind(main_mod .. " + Print", hl.dsp.exec_cmd("hyprpicker -al")) -- color picker
+hl.bind(main_mod .. " + P", hl.dsp.exec_cmd("hyprpicker -al")) -- color picker
 
 --[[ WINDOWS --]]
 
@@ -89,3 +86,7 @@ hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next"), { locked = true })
 hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true })
+
+-- "PRINT"/"STAMP" key to take screenshots
+hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m region -o ~/Pictures/Screenshots -z")) -- selected region
+hl.bind(main_mod .. " + Print", hl.dsp.exec_cmd("hyprshot -m active -m output -o ~/Pictures/Screenshots -z")) -- full screen

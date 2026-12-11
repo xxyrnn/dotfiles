@@ -1,1 +1,8 @@
-/home/xyrn/.config/themes/samurai/configs/nvim/xyrn.lua
+return {
+    dir = "~/Playground/nord.nvim",
+    lazy = false,
+    priority = 1000,
+    config = function()
+        vim.cmd.colorscheme("nord")
+    end
+}

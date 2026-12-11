@@ -17,7 +17,7 @@ hl.workspace_rule({ workspace = "2", layout = "monocle" })
 -- browsers and pdf readers on workspace 2
 hl.window_rule({
 	match = {
-		class = "^(helium|firefox|chromium|org.gnome.Evince|atril|zathura)$"
+		class = "^(firefox|chromium|org.gnome.Evince|atril|org.pwmt.zathura)$"
 	},
 
 	workspace = "2"
@@ -132,14 +132,23 @@ hl.window_rule({
 
 --[[ LAYER RULES --]]
 
-hl.layer_rule({
-	name = "blur-swaync",
-	match = {
-		namespace = "swaync-control-center;swaync-notification-window"
-	},
+-- hl.layer_rule({
+-- 	name = "blur-swaync",
+-- 	match = {
+-- 		namespace = "swaync-control-center;swaync-notification-window"
+-- 	},
+--
+-- 	blur = true,
+-- 	ignore_alpha = 0.5
+-- })
 
-	blur = true,
-	ignore_alpha = 0.5
+-- blur wleave background
+hl.layer_rule({
+    name = "blur-wleave",
+    match = { namespace = "logout_dialog" },
+
+    blur = true,
+    ignore_alpha = 0.3
 })
 
 --[[ XWAYLAND --]]
